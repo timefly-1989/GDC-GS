@@ -1,0 +1,164 @@
+{
+  "panel": [
+    {
+      "name": "rock_empty_50_1",
+      "views": [
+        4,
+        24,
+        51
+      ],
+      "axis_deg": [
+        49.700795825614826,
+        49.826775300880485,
+        89.12597768894615
+      ],
+      "target": [
+        50,
+        50,
+        90
+      ],
+      "case": "rock_empty_50_1",
+      "expanded": 1,
+      "pairs": [
+        {
+          "views": [
+            "0004",
+            "0024"
+          ],
+          "shared_interior_tracks": 49,
+          "qualified_tracks": 49,
+          "cells": [
+            2,
+            3
+          ],
+          "score": 2.655814110395419,
+          "median_error_px": 0.1633224105418692,
+          "median_angle_deg": 55.3617542741793,
+          "median_std_255": 6.764328479766846,
+          "eligible": false
+        },
+        {
+          "views": [
+            "0004",
+            "0051"
+          ],
+          "shared_interior_tracks": 15,
+          "qualified_tracks": 15,
+          "cells": [
+            2,
+            1
+          ],
+          "score": 0.32030846588999357,
+          "median_error_px": 0.8380510028188768,
+          "median_angle_deg": 97.0009630255128,
+          "median_std_255": 6.015298366546631,
+          "eligible": false
+        },
+        {
+          "views": [
+            "0024",
+            "0051"
+          ],
+          "shared_interior_tracks": 144,
+          "qualified_tracks": 143,
+          "cells": [
+            4,
+            4
+          ],
+          "score": 15.72569576760888,
+          "median_error_px": 0.5067877048125929,
+          "median_angle_deg": 56.22937332669823,
+          "median_std_255": 7.114582538604736,
+          "eligible": true
+        }
+      ],
+      "points": 200
+    },
+    {
+      "name": "rock_empty_65_1",
+      "views": [
+        3,
+        21,
+        64
+      ],
+      "axis_deg": [
+        63.7199402383835,
+        65.28411154547284,
+        110.59782413401213
+      ],
+      "target": [
+        65,
+        65,
+        110
+      ],
+      "case": "rock_empty_65_1",
+      "expanded": 0,
+      "pairs": [
+        {
+          "views": [
+            "0003",
+            "0021"
+          ],
+          "shared_interior_tracks": 23,
+          "qualified_tracks": 23,
+          "cells": [
+            2,
+            2
+          ],
+          "score": 1.2741101918903808,
+          "median_error_px": 0.19113984885642415,
+          "median_angle_deg": 71.96013134966164,
+          "median_std_255": 6.735470294952393,
+          "eligible": false
+        },
+        {
+          "views": [
+            "0003",
+            "0064"
+          ],
+          "shared_interior_tracks": 25,
+          "qualified_tracks": 25,
+          "cells": [
+            2,
+            2
+          ],
+          "score": 1.3387892518735944,
+          "median_error_px": 0.14260534028344224,
+          "median_angle_deg": 71.33168181050502,
+          "median_std_255": 6.599663257598877,
+          "eligible": false
+        },
+        {
+          "views": [
+            "0021",
+            "0064"
+          ],
+          "shared_interior_tracks": 0,
+          "qualified_tracks": 0,
+          "cells": [
+            0,
+            0
+          ],
+          "score": 0.0,
+          "median_error_px": null,
+          "median_angle_deg": null,
+          "median_std_255": null,
+          "eligible": false
+        }
+      ],
+      "points": 48
+    }
+  ],
+  "selection": "First disjoint triple in each of the two Rock angle panels. Chosen after topology audit, before mesh fitting, no replacement. One object. Recompute graphs after crop. Retain failures.",
+  "protocol": "Apply paper tone map. Recenter principal point and resample using 2/3 magnification to 1512x1008, COLMAP retriangulation, training 756x504. Unmodified volumetric fusion 2mm. Shared per-triplet warmup, continuation seed 1, independent source sampler. Four arms. Custom CD20 and F1/recall at 1mm on visible points with 0.5mm GT voxelization and no alignment, silhouette trimming or other spatial crop. Not official Martine evaluation.",
+  "arms": [
+    "native",
+    "graph_native",
+    "complete",
+    "graph_corr"
+  ],
+  "seeds": [
+    1
+  ],
+  "base": "4bc455af5b0cf7dd82d6354aee0e495dcc089a0158bd0b032b146bb09bc8854a"
+}

@@ -1,0 +1,75 @@
+{
+  "case": "scan105_01_34_40",
+  "mode": "complete",
+  "seed": 1,
+  "start": "2026-12-27T19:36:24.636638+00:00",
+  "gpu": "1",
+  "status": "scored",
+  "end": "2026-12-27T19:47:02.494308+00:00",
+  "visible": {
+    "prediction_points": 470104,
+    "reference_points": 744263,
+    "accuracy_cd20_mm": 7.117069754884495,
+    "completeness_cd20_mm": 2.4597287462434854,
+    "cd20_mm": 4.78839925056399,
+    "precision_1mm": 0.4745162772492895,
+    "recall_1mm": 0.5648312491686407,
+    "fscore_1mm": 0.5157497657271481,
+    "precision_2mm": 0.5447475452240356,
+    "recall_2mm": 0.7838801606421386,
+    "fscore_2mm": 0.642793750836683,
+    "single_view_reference_points": 248395,
+    "coview_reference_points": 495868,
+    "single_view_recall_1mm": 0.32854928641880876,
+    "coview_recall_1mm": 0.683191897843781
+  },
+  "raw": {
+    "prediction_points": 655249,
+    "reference_points": 744263,
+    "accuracy_cd20_mm": 10.27953538224543,
+    "completeness_cd20_mm": 2.1453688904936166,
+    "cd20_mm": 6.212452136369523,
+    "precision_1mm": 0.34049346126434377,
+    "recall_1mm": 0.5660606532905706,
+    "fscore_1mm": 0.42521444231509653,
+    "precision_2mm": 0.39245843946347114,
+    "recall_2mm": 0.7872472499640584,
+    "fscore_2mm": 0.523794756542595,
+    "single_view_reference_points": 248395,
+    "coview_reference_points": 495868,
+    "single_view_recall_1mm": 0.3294430242154633,
+    "coview_recall_1mm": 0.6845894471915913
+  },
+  "mesh_sha256": "c3b70e01a1d091642fd1d249866038424a10fcd2d44847f8f5d27e1c98a45735",
+  "score_sha256": "aabd0788263e9b2d261af740876f419cb30c92144f56dc694000ac4d7a71e12d",
+  "train_sha256": "d91cf45814e3b41d9557660803caa3f6a466bb113f42c3017267dda9e84e39da",
+  "calls": 6000,
+  "n": {},
+  "cache": "58fea0234d071b5b79f76015c0c31fe833c37c598fdaf2bac9afd75fed7a9f04",
+  "seed_after_safe_state": 1,
+  "draws": 7000,
+  "source_sha256": "bc1194f8847a4d39d292a3c4df745c8ad0b54b50bb41073fa58b87c7ae863ae9",
+  "training_seconds": 606.3468649240676,
+  "peak_reserved_bytes": 2231369728,
+  "graph": {
+    "0001": [
+      "0034",
+      "0040"
+    ],
+    "0034": [
+      "0040",
+      "0001"
+    ],
+    "0040": [
+      "0034",
+      "0001"
+    ]
+  },
+  "intervention_sha256": "9980f1c38b1bfce4774e0ad011036e866c40b1e4a4751f8cfc00c55eacf7b585",
+  "gains": null,
+  "calibration_sha256": null,
+  "matcher_sha256": "790d07f0cbc0e6afadbf0b0f3007dca419d2a7b4239f11f66519c859518ef0a0",
+  "iterations": 10000,
+  "raw_score_sha256": "30a13d1255f1823d24674107ce3eb4faca39bef3bbcfe28ef44fe6f0f61abd52",
+  "raw_mesh_sha256": "54a71b773f6a34831cb68b73e37cd636349d8e45f749e13d24f19f132cccc201"
+}

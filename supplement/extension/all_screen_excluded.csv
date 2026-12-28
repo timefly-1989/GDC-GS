@@ -1,0 +1,12 @@
+case,level,scan,rank,overlap,reason
+scan037_18_39_44,low,37,3,0.5947455811457695,no_initialization
+scan037_07_30_40,low,37,8,0.5976615955992014,no_initialization
+scan037_19_28_39,low,37,11,0.5803048550484341,no_initialization
+scan083_04_41_46,low,83,2,0.7521049369430743,under_12
+scan083_06_41_46,low,83,6,0.7518540103694535,no_initialization
+scan110_15_39_47,low,110,3,0.8722071078571577,no_initialization
+scan110_24_39_47,low,110,4,0.872246622624313,no_initialization
+scan110_25_39_47,low,110,5,0.8743966007047769,no_initialization
+scan110_06_25_42,low,110,8,0.8833274590079215,no_initialization
+scan110_01_39_41,low,110,10,0.825930065923887,no_initialization
+scan110_20_33_41,low,110,11,0.8734605845714669,no_initialization

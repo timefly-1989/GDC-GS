@@ -1,0 +1,102 @@
+{
+  "graph": {
+    "neighbors": {
+      "0004": [],
+      "0024": [
+        "0051"
+      ],
+      "0051": [
+        "0024"
+      ]
+    },
+    "pairs": [
+      {
+        "views": [
+          "0004",
+          "0024"
+        ],
+        "shared_interior_tracks": 49,
+        "qualified_tracks": 49,
+        "cells": [
+          2,
+          3
+        ],
+        "score": 2.655814110395419,
+        "median_error_px": 0.1633224105418692,
+        "median_angle_deg": 55.3617542741793,
+        "median_std_255": 6.764328479766846,
+        "eligible": false,
+        "added": []
+      },
+      {
+        "views": [
+          "0004",
+          "0051"
+        ],
+        "shared_interior_tracks": 15,
+        "qualified_tracks": 15,
+        "cells": [
+          2,
+          1
+        ],
+        "score": 0.32030846588999357,
+        "median_error_px": 0.8380510028188768,
+        "median_angle_deg": 97.0009630255128,
+        "median_std_255": 6.015298366546631,
+        "eligible": false,
+        "added": []
+      },
+      {
+        "views": [
+          "0024",
+          "0051"
+        ],
+        "shared_interior_tracks": 144,
+        "qualified_tracks": 143,
+        "cells": [
+          4,
+          4
+        ],
+        "score": 15.72569576760888,
+        "median_error_px": 0.5067877048125929,
+        "median_angle_deg": 56.22937332669823,
+        "median_std_255": 7.114582538604736,
+        "eligible": true,
+        "added": [
+          [
+            "0024",
+            "0051"
+          ],
+          [
+            "0051",
+            "0024"
+          ]
+        ]
+      }
+    ],
+    "original": {
+      "0004": [],
+      "0051": [],
+      "0024": []
+    },
+    "rule": {
+      "max_error_px": 2.0,
+      "angle_deg": [
+        2.0,
+        100.0
+      ],
+      "patch_radius": 4,
+      "min_std_255": 4.0,
+      "grid": 4,
+      "min_cells_per_image": 3,
+      "min_tracks": 12
+    }
+  },
+  "checkpoint": "8493e45f461fceae4de00c2774c900caad35c74793ff1cae0bbe5f2e8fb307e9",
+  "initialization": "37a17445eeed734ba798db43f0ae9216d27a627148bbd422c1a745367b9a6342",
+  "views": [
+    "6460a59241a159c163d311ade2fbbba4cf9f0ae51796b30bb9b9bdeff8e59bf8",
+    "7e6ecfcd94741fdc8854b818a454b31ba604b9b2c6ab63f17d6bc799f7373bab",
+    "0c754f0ed2b10a2dd5f4ba25cbcee3c5abaa0447a467f0edeb4304cb7192ea38"
+  ]
+}

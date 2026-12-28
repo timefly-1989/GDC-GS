@@ -1,0 +1,4 @@
+# Preserve experiment digests and recorded line endings on every platform.
+* -text
+*.npz binary
+*.zip binary

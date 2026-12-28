@@ -1,0 +1,1025 @@
+{
+  "time": "2026-12-16T23:03:40.257167+00:00",
+  "calibration_hash": "8b43372f1da621b4120ca4fbe44b1c16a66c0f159587a6bb61231a66e654c3ef",
+  "cases": [
+    {
+      "case": "scan006_01_18_21",
+      "views": [
+        {
+          "n": "0001",
+          "target": "0018",
+          "sampled": 8192,
+          "matched": 202,
+          "with_ref": 7071,
+          "accepted_with_ref": 169
+        },
+        {
+          "n": "0001",
+          "target": "0021",
+          "sampled": 8192,
+          "matched": 198,
+          "with_ref": 6961,
+          "accepted_with_ref": 137
+        },
+        {
+          "n": "0018",
+          "target": "0021",
+          "sampled": 8192,
+          "matched": 744,
+          "with_ref": 5937,
+          "accepted_with_ref": 561
+        },
+        {
+          "n": "0018",
+          "target": "0001",
+          "sampled": 8192,
+          "matched": 521,
+          "with_ref": 7611,
+          "accepted_with_ref": 473
+        },
+        {
+          "n": "0021",
+          "target": "0018",
+          "sampled": 8192,
+          "matched": 744,
+          "with_ref": 6042,
+          "accepted_with_ref": 560
+        },
+        {
+          "n": "0021",
+          "target": "0001",
+          "sampled": 8192,
+          "matched": 862,
+          "with_ref": 7690,
+          "accepted_with_ref": 805
+        }
+      ]
+    },
+    {
+      "case": "scan006_21_30_37",
+      "views": [
+        {
+          "n": "0021",
+          "target": "0037",
+          "sampled": 8192,
+          "matched": 1230,
+          "with_ref": 5709,
+          "accepted_with_ref": 1010
+        },
+        {
+          "n": "0037",
+          "target": "0021",
+          "sampled": 8192,
+          "matched": 1292,
+          "with_ref": 5863,
+          "accepted_with_ref": 1078
+        }
+      ]
+    },
+    {
+      "case": "scan006_27_39_42",
+      "views": [
+        {
+          "n": "0039",
+          "target": "0042",
+          "sampled": 8192,
+          "matched": 788,
+          "with_ref": 6321,
+          "accepted_with_ref": 720
+        },
+        {
+          "n": "0042",
+          "target": "0039",
+          "sampled": 8192,
+          "matched": 453,
+          "with_ref": 4947,
+          "accepted_with_ref": 388
+        }
+      ]
+    },
+    {
+      "case": "scan010_04_07_37",
+      "views": [
+        {
+          "n": "0004",
+          "target": "0007",
+          "sampled": 8192,
+          "matched": 885,
+          "with_ref": 6731,
+          "accepted_with_ref": 798
+        },
+        {
+          "n": "0004",
+          "target": "0037",
+          "sampled": 8192,
+          "matched": 1779,
+          "with_ref": 7209,
+          "accepted_with_ref": 1621
+        },
+        {
+          "n": "0007",
+          "target": "0004",
+          "sampled": 8192,
+          "matched": 965,
+          "with_ref": 7020,
+          "accepted_with_ref": 841
+        },
+        {
+          "n": "0007",
+          "target": "0037",
+          "sampled": 8192,
+          "matched": 1351,
+          "with_ref": 7074,
+          "accepted_with_ref": 1159
+        },
+        {
+          "n": "0037",
+          "target": "0007",
+          "sampled": 8192,
+          "matched": 705,
+          "with_ref": 6771,
+          "accepted_with_ref": 569
+        },
+        {
+          "n": "0037",
+          "target": "0004",
+          "sampled": 8192,
+          "matched": 980,
+          "with_ref": 6639,
+          "accepted_with_ref": 759
+        }
+      ]
+    },
+    {
+      "case": "scan010_07_08_12",
+      "views": [
+        {
+          "n": "0007",
+          "target": "0008",
+          "sampled": 8192,
+          "matched": 820,
+          "with_ref": 6923,
+          "accepted_with_ref": 712
+        },
+        {
+          "n": "0007",
+          "target": "0012",
+          "sampled": 8192,
+          "matched": 1134,
+          "with_ref": 7795,
+          "accepted_with_ref": 1002
+        },
+        {
+          "n": "0008",
+          "target": "0007",
+          "sampled": 8192,
+          "matched": 772,
+          "with_ref": 6607,
+          "accepted_with_ref": 679
+        },
+        {
+          "n": "0008",
+          "target": "0012",
+          "sampled": 8192,
+          "matched": 1203,
+          "with_ref": 7734,
+          "accepted_with_ref": 1054
+        },
+        {
+          "n": "0012",
+          "target": "0008",
+          "sampled": 8192,
+          "matched": 652,
+          "with_ref": 7761,
+          "accepted_with_ref": 593
+        },
+        {
+          "n": "0012",
+          "target": "0007",
+          "sampled": 8192,
+          "matched": 822,
+          "with_ref": 7896,
+          "accepted_with_ref": 774
+        }
+      ]
+    },
+    {
+      "case": "scan010_13_17_18",
+      "views": [
+        {
+          "n": "0013",
+          "target": "0017",
+          "sampled": 8192,
+          "matched": 594,
+          "with_ref": 7469,
+          "accepted_with_ref": 520
+        },
+        {
+          "n": "0017",
+          "target": "0018",
+          "sampled": 8192,
+          "matched": 928,
+          "with_ref": 6622,
+          "accepted_with_ref": 798
+        },
+        {
+          "n": "0017",
+          "target": "0013",
+          "sampled": 8192,
+          "matched": 1157,
+          "with_ref": 7360,
+          "accepted_with_ref": 1045
+        },
+        {
+          "n": "0018",
+          "target": "0017",
+          "sampled": 8192,
+          "matched": 836,
+          "with_ref": 6293,
+          "accepted_with_ref": 647
+        }
+      ]
+    },
+    {
+      "case": "scan023_01_06_47",
+      "views": [
+        {
+          "n": "0001",
+          "target": "0047",
+          "sampled": 8192,
+          "matched": 190,
+          "with_ref": 5242,
+          "accepted_with_ref": 162
+        },
+        {
+          "n": "0001",
+          "target": "0006",
+          "sampled": 8192,
+          "matched": 217,
+          "with_ref": 2669,
+          "accepted_with_ref": 81
+        },
+        {
+          "n": "0006",
+          "target": "0001",
+          "sampled": 8192,
+          "matched": 49,
+          "with_ref": 2242,
+          "accepted_with_ref": 30
+        },
+        {
+          "n": "0047",
+          "target": "0001",
+          "sampled": 8192,
+          "matched": 276,
+          "with_ref": 6980,
+          "accepted_with_ref": 231
+        }
+      ]
+    },
+    {
+      "case": "scan023_18_20_47",
+      "views": [
+        {
+          "n": "0018",
+          "target": "0020",
+          "sampled": 8192,
+          "matched": 224,
+          "with_ref": 6245,
+          "accepted_with_ref": 191
+        },
+        {
+          "n": "0020",
+          "target": "0018",
+          "sampled": 8192,
+          "matched": 230,
+          "with_ref": 5722,
+          "accepted_with_ref": 180
+        }
+      ]
+    },
+    {
+      "case": "scan023_24_27_39",
+      "views": [
+        {
+          "n": "0024",
+          "target": "0027",
+          "sampled": 8192,
+          "matched": 723,
+          "with_ref": 6275,
+          "accepted_with_ref": 515
+        },
+        {
+          "n": "0024",
+          "target": "0039",
+          "sampled": 8192,
+          "matched": 412,
+          "with_ref": 7035,
+          "accepted_with_ref": 246
+        },
+        {
+          "n": "0027",
+          "target": "0024",
+          "sampled": 8192,
+          "matched": 766,
+          "with_ref": 6384,
+          "accepted_with_ref": 540
+        },
+        {
+          "n": "0039",
+          "target": "0024",
+          "sampled": 8192,
+          "matched": 418,
+          "with_ref": 7296,
+          "accepted_with_ref": 370
+        }
+      ]
+    },
+    {
+      "case": "scan033_03_05_42",
+      "views": [
+        {
+          "n": "0003",
+          "target": "0005",
+          "sampled": 8192,
+          "matched": 374,
+          "with_ref": 5865,
+          "accepted_with_ref": 326
+        },
+        {
+          "n": "0003",
+          "target": "0042",
+          "sampled": 8192,
+          "matched": 429,
+          "with_ref": 6682,
+          "accepted_with_ref": 365
+        },
+        {
+          "n": "0005",
+          "target": "0003",
+          "sampled": 8192,
+          "matched": 500,
+          "with_ref": 6476,
+          "accepted_with_ref": 454
+        },
+        {
+          "n": "0005",
+          "target": "0042",
+          "sampled": 8192,
+          "matched": 353,
+          "with_ref": 7232,
+          "accepted_with_ref": 347
+        },
+        {
+          "n": "0042",
+          "target": "0003",
+          "sampled": 8192,
+          "matched": 422,
+          "with_ref": 6846,
+          "accepted_with_ref": 407
+        },
+        {
+          "n": "0042",
+          "target": "0005",
+          "sampled": 8192,
+          "matched": 355,
+          "with_ref": 6934,
+          "accepted_with_ref": 355
+        }
+      ]
+    },
+    {
+      "case": "scan033_06_15_21",
+      "views": [
+        {
+          "n": "0006",
+          "target": "0021",
+          "sampled": 8192,
+          "matched": 437,
+          "with_ref": 6263,
+          "accepted_with_ref": 392
+        },
+        {
+          "n": "0006",
+          "target": "0015",
+          "sampled": 8192,
+          "matched": 346,
+          "with_ref": 7445,
+          "accepted_with_ref": 314
+        },
+        {
+          "n": "0015",
+          "target": "0021",
+          "sampled": 8192,
+          "matched": 253,
+          "with_ref": 7195,
+          "accepted_with_ref": 245
+        },
+        {
+          "n": "0015",
+          "target": "0006",
+          "sampled": 8192,
+          "matched": 361,
+          "with_ref": 6780,
+          "accepted_with_ref": 329
+        },
+        {
+          "n": "0021",
+          "target": "0006",
+          "sampled": 8192,
+          "matched": 425,
+          "with_ref": 7204,
+          "accepted_with_ref": 411
+        },
+        {
+          "n": "0021",
+          "target": "0015",
+          "sampled": 8192,
+          "matched": 242,
+          "with_ref": 7342,
+          "accepted_with_ref": 237
+        }
+      ]
+    },
+    {
+      "case": "scan033_20_28_34",
+      "views": [
+        {
+          "n": "0020",
+          "target": "0034",
+          "sampled": 8192,
+          "matched": 598,
+          "with_ref": 6272,
+          "accepted_with_ref": 529
+        },
+        {
+          "n": "0028",
+          "target": "0034",
+          "sampled": 8192,
+          "matched": 308,
+          "with_ref": 7700,
+          "accepted_with_ref": 256
+        },
+        {
+          "n": "0034",
+          "target": "0028",
+          "sampled": 8192,
+          "matched": 419,
+          "with_ref": 7226,
+          "accepted_with_ref": 368
+        },
+        {
+          "n": "0034",
+          "target": "0020",
+          "sampled": 8192,
+          "matched": 290,
+          "with_ref": 6370,
+          "accepted_with_ref": 219
+        }
+      ]
+    },
+    {
+      "case": "scan044_05_21_30",
+      "views": [
+        {
+          "n": "0005",
+          "target": "0021",
+          "sampled": 8192,
+          "matched": 154,
+          "with_ref": 4126,
+          "accepted_with_ref": 53
+        },
+        {
+          "n": "0021",
+          "target": "0005",
+          "sampled": 8192,
+          "matched": 294,
+          "with_ref": 4755,
+          "accepted_with_ref": 93
+        }
+      ]
+    },
+    {
+      "case": "scan044_29_31_40",
+      "views": [
+        {
+          "n": "0029",
+          "target": "0031",
+          "sampled": 8192,
+          "matched": 601,
+          "with_ref": 3881,
+          "accepted_with_ref": 355
+        },
+        {
+          "n": "0031",
+          "target": "0029",
+          "sampled": 8192,
+          "matched": 714,
+          "with_ref": 3148,
+          "accepted_with_ref": 331
+        }
+      ]
+    },
+    {
+      "case": "scan044_29_37_44",
+      "views": [
+        {
+          "n": "0037",
+          "target": "0044",
+          "sampled": 8192,
+          "matched": 585,
+          "with_ref": 7759,
+          "accepted_with_ref": 578
+        },
+        {
+          "n": "0044",
+          "target": "0037",
+          "sampled": 8192,
+          "matched": 560,
+          "with_ref": 7941,
+          "accepted_with_ref": 552
+        }
+      ]
+    },
+    {
+      "case": "scan050_04_43_46",
+      "views": [
+        {
+          "n": "0043",
+          "target": "0046",
+          "sampled": 8192,
+          "matched": 218,
+          "with_ref": 5991,
+          "accepted_with_ref": 173
+        },
+        {
+          "n": "0046",
+          "target": "0043",
+          "sampled": 8192,
+          "matched": 201,
+          "with_ref": 5142,
+          "accepted_with_ref": 159
+        }
+      ]
+    },
+    {
+      "case": "scan050_06_26_34",
+      "views": [
+        {
+          "n": "0026",
+          "target": "0034",
+          "sampled": 8192,
+          "matched": 324,
+          "with_ref": 7551,
+          "accepted_with_ref": 311
+        },
+        {
+          "n": "0034",
+          "target": "0026",
+          "sampled": 8192,
+          "matched": 314,
+          "with_ref": 7224,
+          "accepted_with_ref": 277
+        }
+      ]
+    },
+    {
+      "case": "scan050_06_33_44",
+      "views": [
+        {
+          "n": "0033",
+          "target": "0044",
+          "sampled": 8192,
+          "matched": 602,
+          "with_ref": 6805,
+          "accepted_with_ref": 501
+        },
+        {
+          "n": "0044",
+          "target": "0033",
+          "sampled": 8192,
+          "matched": 577,
+          "with_ref": 6800,
+          "accepted_with_ref": 487
+        }
+      ]
+    },
+    {
+      "case": "scan061_01_07_43",
+      "views": [
+        {
+          "n": "0001",
+          "target": "0007",
+          "sampled": 8192,
+          "matched": 653,
+          "with_ref": 7729,
+          "accepted_with_ref": 651
+        },
+        {
+          "n": "0001",
+          "target": "0043",
+          "sampled": 8192,
+          "matched": 489,
+          "with_ref": 8137,
+          "accepted_with_ref": 489
+        },
+        {
+          "n": "0007",
+          "target": "0001",
+          "sampled": 8192,
+          "matched": 432,
+          "with_ref": 6249,
+          "accepted_with_ref": 410
+        },
+        {
+          "n": "0007",
+          "target": "0043",
+          "sampled": 8192,
+          "matched": 323,
+          "with_ref": 7893,
+          "accepted_with_ref": 322
+        },
+        {
+          "n": "0043",
+          "target": "0007",
+          "sampled": 8192,
+          "matched": 370,
+          "with_ref": 7908,
+          "accepted_with_ref": 355
+        },
+        {
+          "n": "0043",
+          "target": "0001",
+          "sampled": 8192,
+          "matched": 341,
+          "with_ref": 8129,
+          "accepted_with_ref": 338
+        }
+      ]
+    },
+    {
+      "case": "scan061_24_29_39",
+      "views": [
+        {
+          "n": "0024",
+          "target": "0029",
+          "sampled": 8192,
+          "matched": 816,
+          "with_ref": 7675,
+          "accepted_with_ref": 775
+        },
+        {
+          "n": "0024",
+          "target": "0039",
+          "sampled": 8192,
+          "matched": 576,
+          "with_ref": 6241,
+          "accepted_with_ref": 477
+        },
+        {
+          "n": "0029",
+          "target": "0024",
+          "sampled": 8192,
+          "matched": 594,
+          "with_ref": 7696,
+          "accepted_with_ref": 580
+        },
+        {
+          "n": "0039",
+          "target": "0024",
+          "sampled": 8192,
+          "matched": 273,
+          "with_ref": 4745,
+          "accepted_with_ref": 241
+        }
+      ]
+    },
+    {
+      "case": "scan061_24_30_40",
+      "views": [
+        {
+          "n": "0024",
+          "target": "0040",
+          "sampled": 8192,
+          "matched": 613,
+          "with_ref": 7278,
+          "accepted_with_ref": 562
+        },
+        {
+          "n": "0024",
+          "target": "0030",
+          "sampled": 8192,
+          "matched": 662,
+          "with_ref": 7248,
+          "accepted_with_ref": 638
+        },
+        {
+          "n": "0030",
+          "target": "0024",
+          "sampled": 8192,
+          "matched": 627,
+          "with_ref": 7659,
+          "accepted_with_ref": 610
+        },
+        {
+          "n": "0030",
+          "target": "0040",
+          "sampled": 8192,
+          "matched": 797,
+          "with_ref": 7777,
+          "accepted_with_ref": 796
+        },
+        {
+          "n": "0040",
+          "target": "0024",
+          "sampled": 8192,
+          "matched": 557,
+          "with_ref": 7289,
+          "accepted_with_ref": 541
+        },
+        {
+          "n": "0040",
+          "target": "0030",
+          "sampled": 8192,
+          "matched": 904,
+          "with_ref": 7288,
+          "accepted_with_ref": 884
+        }
+      ]
+    },
+    {
+      "case": "scan074_16_40_41",
+      "views": [
+        {
+          "n": "0016",
+          "target": "0041",
+          "sampled": 8192,
+          "matched": 285,
+          "with_ref": 7536,
+          "accepted_with_ref": 278
+        },
+        {
+          "n": "0016",
+          "target": "0040",
+          "sampled": 8192,
+          "matched": 301,
+          "with_ref": 7738,
+          "accepted_with_ref": 286
+        },
+        {
+          "n": "0040",
+          "target": "0041",
+          "sampled": 8192,
+          "matched": 207,
+          "with_ref": 3734,
+          "accepted_with_ref": 183
+        },
+        {
+          "n": "0040",
+          "target": "0016",
+          "sampled": 8192,
+          "matched": 525,
+          "with_ref": 6665,
+          "accepted_with_ref": 485
+        },
+        {
+          "n": "0041",
+          "target": "0040",
+          "sampled": 8192,
+          "matched": 190,
+          "with_ref": 3625,
+          "accepted_with_ref": 165
+        },
+        {
+          "n": "0041",
+          "target": "0016",
+          "sampled": 8192,
+          "matched": 317,
+          "with_ref": 6226,
+          "accepted_with_ref": 271
+        }
+      ]
+    },
+    {
+      "case": "scan074_17_40_45",
+      "views": [
+        {
+          "n": "0017",
+          "target": "0040",
+          "sampled": 8192,
+          "matched": 227,
+          "with_ref": 7554,
+          "accepted_with_ref": 226
+        },
+        {
+          "n": "0017",
+          "target": "0045",
+          "sampled": 8192,
+          "matched": 239,
+          "with_ref": 7290,
+          "accepted_with_ref": 227
+        },
+        {
+          "n": "0040",
+          "target": "0017",
+          "sampled": 8192,
+          "matched": 198,
+          "with_ref": 6710,
+          "accepted_with_ref": 177
+        },
+        {
+          "n": "0045",
+          "target": "0017",
+          "sampled": 8192,
+          "matched": 162,
+          "with_ref": 7205,
+          "accepted_with_ref": 153
+        }
+      ]
+    },
+    {
+      "case": "scan074_18_20_46",
+      "views": [
+        {
+          "n": "0018",
+          "target": "0020",
+          "sampled": 8192,
+          "matched": 145,
+          "with_ref": 5536,
+          "accepted_with_ref": 110
+        },
+        {
+          "n": "0020",
+          "target": "0018",
+          "sampled": 8192,
+          "matched": 154,
+          "with_ref": 5383,
+          "accepted_with_ref": 128
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "6": {
+      "accepted": 5901,
+      "sampled": 81920,
+      "with_ref": 64152,
+      "matched": 7034,
+      "bounded": {
+        "mae_before": 8.19009662664375,
+        "mae_after": 7.8850490685334,
+        "all_labelled_mae_change": -0.028059696352556104,
+        "improved": 0.7310625317742755,
+        "mse_change": -1.7979153386080644
+      },
+      "corr": {
+        "mae_before": 8.19009662664375,
+        "mae_after": 7.650229641556777,
+        "all_labelled_mae_change": -0.04965948183997735,
+        "improved": 0.7064904253516353,
+        "mse_change": -2.889771160953495
+      }
+    },
+    "10": {
+      "accepted": 13571,
+      "sampled": 131072,
+      "with_ref": 113904,
+      "matched": 15583,
+      "bounded": {
+        "mae_before": 10.180024630406235,
+        "mae_after": 9.65925209216927,
+        "all_labelled_mae_change": -0.06204702307569404,
+        "improved": 0.7814457298651536,
+        "mse_change": -5.969546296447756
+      },
+      "corr": {
+        "mae_before": 10.180024630406235,
+        "mae_after": 9.182289397593912,
+        "all_labelled_mae_change": -0.11887435774420609,
+        "improved": 0.7706138088571218,
+        "mse_change": -10.500576741406878
+      }
+    },
+    "23": {
+      "accepted": 2546,
+      "sampled": 81920,
+      "with_ref": 56090,
+      "matched": 3505,
+      "bounded": {
+        "mae_before": 17.53184870061028,
+        "mae_after": 17.378971894284703,
+        "all_labelled_mae_change": -0.006939282383756781,
+        "improved": 0.6508248232521603,
+        "mse_change": -1.7215573585749007
+      },
+      "corr": {
+        "mae_before": 17.53184870061028,
+        "mae_after": 17.239866313877446,
+        "all_labelled_mae_change": -0.013253470433620844,
+        "improved": 0.6433621366849961,
+        "mse_change": -3.035846319037271
+      }
+    },
+    "33": {
+      "accepted": 5554,
+      "sampled": 131072,
+      "with_ref": 109832,
+      "matched": 6112,
+      "bounded": {
+        "mae_before": 18.067120174989025,
+        "mae_after": 18.015310323620977,
+        "all_labelled_mae_change": -0.002619927839774662,
+        "improved": 0.5999279798343536,
+        "mse_change": -0.30481660482037365
+      },
+      "corr": {
+        "mae_before": 18.067120174989025,
+        "mae_after": 17.972463257841188,
+        "all_labelled_mae_change": -0.004786624279254501,
+        "improved": 0.5932661145120633,
+        "mse_change": -0.5057934381645101
+      }
+    },
+    "44": {
+      "accepted": 1962,
+      "sampled": 49152,
+      "with_ref": 31610,
+      "matched": 2908,
+      "bounded": {
+        "mae_before": 10.474881113608435,
+        "mae_after": 10.31372819841007,
+        "all_labelled_mae_change": -0.01000259473645021,
+        "improved": 0.6559633027522935,
+        "mse_change": -1.8367481459416217
+      },
+      "corr": {
+        "mae_before": 10.474881113608435,
+        "mae_after": 10.18475992962046,
+        "all_labelled_mae_change": -0.0180075217647709,
+        "improved": 0.6396534148827727,
+        "mse_change": -3.303425690627634
+      }
+    },
+    "50": {
+      "accepted": 1908,
+      "sampled": 49152,
+      "with_ref": 39513,
+      "matched": 2236,
+      "bounded": {
+        "mae_before": 14.611845246400973,
+        "mae_after": 14.409149127687236,
+        "all_labelled_mae_change": -0.009787770974256801,
+        "improved": 0.6483228511530398,
+        "mse_change": -1.2850292870953237
+      },
+      "corr": {
+        "mae_before": 14.611845246400973,
+        "mae_after": 14.264812262709697,
+        "all_labelled_mae_change": -0.01675749583385098,
+        "improved": 0.6341719077568134,
+        "mse_change": -1.9833326207415192
+      }
+    },
+    "61": {
+      "accepted": 8669,
+      "sampled": 131072,
+      "with_ref": 116941,
+      "matched": 9027,
+      "bounded": {
+        "mae_before": 6.273792013878338,
+        "mae_after": 6.134311875920193,
+        "all_labelled_mae_change": -0.01033985784249456,
+        "improved": 0.7259199446302919,
+        "mse_change": -0.7157810696959686
+      },
+      "corr": {
+        "mae_before": 6.273792013878338,
+        "mae_after": 6.01987453915812,
+        "all_labelled_mae_change": -0.01882325778255332,
+        "improved": 0.7064251932172108,
+        "mse_change": -1.2690689087198095
+      }
+    },
+    "74": {
+      "accepted": 2689,
+      "sampled": 98304,
+      "with_ref": 75202,
+      "matched": 2950,
+      "bounded": {
+        "mae_before": 28.521339615821482,
+        "mae_after": 28.47107080893786,
+        "all_labelled_mae_change": -0.001797463122125172,
+        "improved": 0.5273335812569728,
+        "mse_change": 2.117473249761303
+      },
+      "corr": {
+        "mae_before": 28.521339615821482,
+        "mae_after": 28.425793332117767,
+        "all_labelled_mae_change": -0.00341645111671619,
+        "improved": 0.5236147266641874,
+        "mse_change": 4.803860828376637
+      }
+    }
+  },
+  "scope": "Frozen 3000-step proposals. Adaptive neighbors. Not mesh quality."
+}

@@ -1,0 +1,56 @@
+{
+  "mode": "graph_native",
+  "seed": 22,
+  "iterations": 4500,
+  "training_seconds": 53.03437725408003,
+  "peak_reserved_bytes": 1994391552,
+  "underlying_loss": "native",
+  "gains": null,
+  "propagation_calls": 500,
+  "stats_keys": [
+    "available",
+    "sampled",
+    "matched",
+    "corrected",
+    "gradient_sign_changed",
+    "sum_abs_mm",
+    "limit_violations"
+  ],
+  "calibration_sha256": null,
+  "totals": {},
+  "seed_after_safe_state": 1,
+  "graph": {
+    "0005": [
+      "0015"
+    ],
+    "0015": [
+      "0029",
+      "0005"
+    ],
+    "0029": [
+      "0015"
+    ]
+  },
+  "matcher_sha256": "790d07f0cbc0e6afadbf0b0f3007dca419d2a7b4239f11f66519c859518ef0a0",
+  "optimizer_budget": 10000,
+  "step_first": 4101,
+  "step_last": 4500,
+  "seconds": 17.521201243856922,
+  "timing_steps": 400,
+  "cache_sha256": "6c6365cfbd86b6ecb82596588ea0559e161794c485d2cab9199cb27b27b06962",
+  "trace_sha256": "ed5f93208e417b43c01bfb75320f71f0f29f9251ed22033ed90e3df3d1819b47",
+  "event_sha256": "01a0228e3a554d166ee35d4cfb55eefd6e512ca2f398a1b9998308a7ef883b28",
+  "event_keys": [
+    "iteration",
+    "source",
+    "target",
+    "x",
+    "y",
+    "u",
+    "v"
+  ],
+  "event_iterations": 100,
+  "event_count": 413209,
+  "probe_sha256": "e33caef276898a39e509ccd1f90c977c17de9b387393892ca6bfb1616c2ff9fe",
+  "gpu": "1"
+}

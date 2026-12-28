@@ -1,0 +1,89 @@
+{
+  "case": "rock_empty_65_1",
+  "mode": "complete",
+  "seed": 1,
+  "start": "2026-12-27T19:52:51.826258+00:00",
+  "gpu": "1",
+  "status": "scored",
+  "end": "2026-12-27T20:04:15.116869+00:00",
+  "visible": {
+    "prediction_points": 1347026,
+    "reference_points": 301626,
+    "accuracy_cd20_mm": 17.70504509871346,
+    "completeness_cd20_mm": 2.702785290596151,
+    "cd20_mm": 10.203915194654805,
+    "precision_1mm": 0.07853374767821854,
+    "recall_1mm": 0.6871058860973523,
+    "fscore_1mm": 0.14095665351306938,
+    "precision_2mm": 0.08737396308608743,
+    "recall_2mm": 0.7580546769840796,
+    "fscore_2mm": 0.15668795265451552,
+    "single_view_reference_points": 104246,
+    "coview_reference_points": 197380,
+    "single_view_recall_1mm": 0.23846478521957676,
+    "coview_recall_1mm": 0.9240551220995035
+  },
+  "raw": {
+    "prediction_points": 1308425,
+    "reference_points": 301626,
+    "accuracy_cd20_mm": 18.02185560766378,
+    "completeness_cd20_mm": 2.7073242272220854,
+    "cd20_mm": 10.364589917442933,
+    "precision_1mm": 0.06742228251523778,
+    "recall_1mm": 0.6845762633194751,
+    "fscore_1mm": 0.12275474330211365,
+    "precision_2mm": 0.07494506754303838,
+    "recall_2mm": 0.7609058900757892,
+    "fscore_2mm": 0.1364505066503288,
+    "single_view_reference_points": 104246,
+    "coview_reference_points": 197380,
+    "single_view_recall_1mm": 0.2351073422481438,
+    "coview_recall_1mm": 0.9219627115209241
+  },
+  "mesh_sha256": "7987f2cf1f2e1ec4f31ba5a13daa1f2a2eecbadb63e9cfb87acdeae9641d6ec8",
+  "score_sha256": "9cad21b6b50db2db9460e6da83b4715278e419b98f1285ae95879dec0a895a0f",
+  "train_sha256": "5746a1b68f546808f0e385cca1ae2b7db203940257b7f7bcc9a43013f550e859",
+  "calls": 5981,
+  "n": {},
+  "cache": "41ce2f4163b596fcbb8cc07d48f7ac7d3c55f13a1ff66149cdf83613402d5d88",
+  "seed_after_safe_state": 1,
+  "draws": 7000,
+  "source_sha256": "ee458d6f9ba203f92314564f05c700af199a72d1b07b1f9932880c8281a8f041",
+  "training_seconds": 659.0633684741333,
+  "peak_reserved_bytes": 1686110208,
+  "graph": {
+    "0003": [
+      "0021",
+      "0064"
+    ],
+    "0021": [
+      "0003",
+      "0064"
+    ],
+    "0064": [
+      "0003",
+      "0021"
+    ]
+  },
+  "intervention_sha256": "9980f1c38b1bfce4774e0ad011036e866c40b1e4a4751f8cfc00c55eacf7b585",
+  "gains": null,
+  "calibration_sha256": null,
+  "matcher_sha256": "790d07f0cbc0e6afadbf0b0f3007dca419d2a7b4239f11f66519c859518ef0a0",
+  "iterations": 10000,
+  "raw_score_sha256": "41f499cdbef34701f1f35fcefee3afb1097460e77c52816857bf73b1094b1053",
+  "raw_mesh_sha256": "2e96b3e2213c86fa356229953c183c11503b8a847aa0dd4694039beb01c9f87d",
+  "whole_object": {
+    "prediction_points": 1500000,
+    "reference_points": 343136,
+    "accuracy_cd20_mm": 17.837507157194484,
+    "completeness_cd20_mm": 4.634883812567794,
+    "cd20_mm": 11.236195484881138,
+    "precision_1mm": 0.07175133333333333,
+    "recall_1mm": 0.6096941154527651,
+    "fscore_1mm": 0.12839286192945107,
+    "precision_2mm": 0.08043733333333333,
+    "recall_2mm": 0.6711129114986477,
+    "fscore_2mm": 0.1436564842809387
+  },
+  "reference_sha256": "0de93e4001cd7df5d6d5d68cf323b0dd68b30192231485a40a8494233c4fe7a0"
+}

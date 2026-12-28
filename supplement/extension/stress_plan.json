@@ -1,0 +1,58 @@
+{
+  "selection": "First available initially empty low triplet per object from the next three distinct objects in registered order (after excluding 24,37,40,55), >=12 initialized points irrespective of expansion or score.",
+  "panel": [
+    {
+      "case": "scan063_05_44_48",
+      "level": "low",
+      "scan": 63,
+      "rank": 6,
+      "overlap": 0.758333339483204,
+      "points": 248,
+      "original": 0,
+      "expanded": 1,
+      "count": 1,
+      "changed": 1,
+      "different": 0,
+      "removed": 0,
+      "isolated_before": 3,
+      "isolated_after": 1
+    },
+    {
+      "case": "scan065_05_29_40",
+      "level": "low",
+      "scan": 65,
+      "rank": 3,
+      "overlap": 0.7378828369220054,
+      "points": 12,
+      "original": 0,
+      "expanded": 0,
+      "count": 0,
+      "changed": 0,
+      "different": 0,
+      "removed": 0,
+      "isolated_before": 3,
+      "isolated_after": 3
+    },
+    {
+      "case": "scan069_06_24_28",
+      "level": "low",
+      "scan": 69,
+      "rank": 10,
+      "overlap": 0.7682190696878392,
+      "points": 192,
+      "original": 0,
+      "expanded": 1,
+      "count": 1,
+      "changed": 1,
+      "different": 0,
+      "removed": 0,
+      "isolated_before": 3,
+      "isolated_after": 1
+    }
+  ],
+  "arms": [
+    "native",
+    "graph_native",
+    "graph_corr"
+  ]
+}

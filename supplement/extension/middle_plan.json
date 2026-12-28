@@ -1,0 +1,46 @@
+{
+  "panel": [
+    {
+      "case": "scan037_05_22_34",
+      "level": "mid",
+      "scan": 37,
+      "overlap": 0.6689891241043883,
+      "median": 0.6689932260716607,
+      "views": [
+        5,
+        22,
+        34
+      ]
+    },
+    {
+      "case": "scan040_24_32_46",
+      "level": "mid",
+      "scan": 40,
+      "overlap": 0.7648388739199176,
+      "median": 0.7648334200160263,
+      "views": [
+        24,
+        32,
+        46
+      ]
+    },
+    {
+      "case": "scan055_08_16_27",
+      "level": "mid",
+      "scan": 55,
+      "overlap": 0.7724676951199155,
+      "median": 0.7724364065717892,
+      "views": [
+        8,
+        16,
+        27
+      ]
+    }
+  ],
+  "rule": "Nearest scene median of original connected 49-view triplets using three available light 3 images, lexicographic tie break. Supplementary comparison. No error-based selection.",
+  "arms": [
+    "native",
+    "graph_native",
+    "graph_corr"
+  ]
+}

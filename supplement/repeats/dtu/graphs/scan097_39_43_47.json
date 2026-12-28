@@ -1,0 +1,125 @@
+{
+  "graph": {
+    "neighbors": {
+      "0039": [
+        "0043",
+        "0047"
+      ],
+      "0043": [
+        "0047",
+        "0039"
+      ],
+      "0047": [
+        "0043",
+        "0039"
+      ]
+    },
+    "pairs": [
+      {
+        "views": [
+          "0039",
+          "0043"
+        ],
+        "shared_interior_tracks": 122,
+        "qualified_tracks": 110,
+        "cells": [
+          5,
+          6
+        ],
+        "score": 22.091779777237445,
+        "median_error_px": 0.346732417196757,
+        "median_angle_deg": 40.0658352245005,
+        "median_std_255": 10.333886623382568,
+        "eligible": true,
+        "added": [
+          [
+            "0039",
+            "0043"
+          ],
+          [
+            "0043",
+            "0039"
+          ]
+        ]
+      },
+      {
+        "views": [
+          "0039",
+          "0047"
+        ],
+        "shared_interior_tracks": 43,
+        "qualified_tracks": 35,
+        "cells": [
+          4,
+          4
+        ],
+        "score": 5.83143271324602,
+        "median_error_px": 0.3810528608086458,
+        "median_angle_deg": 77.17945661294631,
+        "median_std_255": 10.773229598999023,
+        "eligible": true,
+        "added": [
+          [
+            "0039",
+            "0047"
+          ],
+          [
+            "0047",
+            "0039"
+          ]
+        ]
+      },
+      {
+        "views": [
+          "0043",
+          "0047"
+        ],
+        "shared_interior_tracks": 421,
+        "qualified_tracks": 360,
+        "cells": [
+          9,
+          9
+        ],
+        "score": 146.79273139415938,
+        "median_error_px": 0.2401577171657265,
+        "median_angle_deg": 37.131733452935634,
+        "median_std_255": 12.551506996154785,
+        "eligible": true,
+        "added": [
+          [
+            "0043",
+            "0047"
+          ],
+          [
+            "0047",
+            "0043"
+          ]
+        ]
+      }
+    ],
+    "original": {
+      "0039": [],
+      "0047": [],
+      "0043": []
+    },
+    "rule": {
+      "max_error_px": 2.0,
+      "angle_deg": [
+        2.0,
+        100.0
+      ],
+      "patch_radius": 4,
+      "min_std_255": 4.0,
+      "grid": 4,
+      "min_cells_per_image": 3,
+      "min_tracks": 12
+    }
+  },
+  "checkpoint": "88e55d90b9b97ab5f2bd73bd9fe10850e3e3d0a62cc30d97ad14e6cbda371af6",
+  "initialization": "492c456af19ee6ef64165af07fb63025ab065bbe10bab5d6743444e2953daa05",
+  "views": [
+    "5e054cf2fa2682f176aa65417be22e53d72931c1f883976ec909bf6383140050",
+    "602a396496c1a28dfa2a2eadd84ac6a28ac8e9a57632eb3f4bf06e68c81afdb6",
+    "92a45f9e57e7293f5ad7c86cde539d23ecf4eb83b95c6b6a9eb48a1405f23883"
+  ]
+}

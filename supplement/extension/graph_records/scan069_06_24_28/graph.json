@@ -1,0 +1,93 @@
+{
+  "neighbors": {
+    "0006": [],
+    "0024": [
+      "0028"
+    ],
+    "0028": [
+      "0024"
+    ]
+  },
+  "pairs": [
+    {
+      "views": [
+        "0006",
+        "0024"
+      ],
+      "shared_interior_tracks": 0,
+      "qualified_tracks": 0,
+      "cells": [
+        0,
+        0
+      ],
+      "score": 0.0,
+      "median_error_px": null,
+      "median_angle_deg": null,
+      "median_std_255": null,
+      "eligible": false,
+      "added": []
+    },
+    {
+      "views": [
+        "0006",
+        "0028"
+      ],
+      "shared_interior_tracks": 0,
+      "qualified_tracks": 0,
+      "cells": [
+        0,
+        0
+      ],
+      "score": 0.0,
+      "median_error_px": null,
+      "median_angle_deg": null,
+      "median_std_255": null,
+      "eligible": false,
+      "added": []
+    },
+    {
+      "views": [
+        "0024",
+        "0028"
+      ],
+      "shared_interior_tracks": 192,
+      "qualified_tracks": 170,
+      "cells": [
+        14,
+        12
+      ],
+      "score": 73.66164408457138,
+      "median_error_px": 0.1978105525008797,
+      "median_angle_deg": 42.57945972905744,
+      "median_std_255": 8.671536445617676,
+      "eligible": true,
+      "added": [
+        [
+          "0024",
+          "0028"
+        ],
+        [
+          "0028",
+          "0024"
+        ]
+      ]
+    }
+  ],
+  "original": {
+    "0006": [],
+    "0028": [],
+    "0024": []
+  },
+  "rule": {
+    "max_error_px": 2.0,
+    "angle_deg": [
+      2.0,
+      100.0
+    ],
+    "patch_radius": 4,
+    "min_std_255": 4.0,
+    "grid": 4,
+    "min_cells_per_image": 3,
+    "min_tracks": 12
+  }
+}

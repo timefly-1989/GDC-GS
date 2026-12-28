@@ -1,0 +1,95 @@
+{
+  "panel": [
+    {
+      "case": "scan037_07_20_48",
+      "level": "low",
+      "scan": 37,
+      "rank": 1,
+      "overlap": 0.6188038998423605,
+      "points": 183,
+      "sha256": "03661eef0d07508fae6257f43872e584c4397bab8837fd48121b1d8ef7c4315a"
+    },
+    {
+      "case": "scan037_02_23_35",
+      "level": "high",
+      "scan": 37,
+      "rank": 1,
+      "overlap": 0.7135544680631288,
+      "points": 1640,
+      "sha256": "ce05c82696a23a33f2127a5d9759e8ace7e31800acf0a5a2906ba7d8061edc7d"
+    },
+    {
+      "case": "scan040_04_16_44",
+      "level": "low",
+      "scan": 40,
+      "rank": 1,
+      "overlap": 0.7205088922007546,
+      "points": 2732,
+      "sha256": "194ba8a94da89a115d073b7ce804deef40afda5cb5932ad1a845e4efb8906c4d"
+    },
+    {
+      "case": "scan040_05_14_26",
+      "level": "high",
+      "scan": 40,
+      "rank": 1,
+      "overlap": 0.8011256847203038,
+      "points": 6660,
+      "sha256": "8f71c812dfb01456f3f238e4cc2186bb040ca83b110b52e107f174a96221c689"
+    },
+    {
+      "case": "scan055_03_10_23",
+      "level": "low",
+      "scan": 55,
+      "rank": 1,
+      "overlap": 0.7433863427948056,
+      "points": 3007,
+      "sha256": "c1aa4e9f780cabfae99e87ec58ad05201c2108a3f7d61b7129abc7dd07cd5a8a"
+    },
+    {
+      "case": "scan055_29_33_47",
+      "level": "high",
+      "scan": 55,
+      "rank": 1,
+      "overlap": 0.8216843783482125,
+      "points": 4853,
+      "sha256": "7add32e8b6cca0459c2abd1e4a78712a58f2497dd1cb2106631bc963c8f89a87"
+    }
+  ],
+  "protocol": "First three registered objects after excluding scan 24 used in engineering, first initialized (>=12 sparse points) in each low/high list in recorded order. Fixed R18 settings. Mean paired CD20 reduction, recall and precision, F1 at 1mm. Keep all errors. Small out-of-development replication, not a benchmark.",
+  "dev_empty": [
+    "scan023_01_06_47",
+    "scan033_20_28_34",
+    "scan061_24_29_39"
+  ],
+  "dev_changed_by_all": [
+    "scan006_21_30_37",
+    "scan006_27_39_42",
+    "scan010_13_17_18",
+    "scan023_01_06_47",
+    "scan023_18_20_47",
+    "scan023_24_27_39",
+    "scan033_20_28_34",
+    "scan044_05_21_30",
+    "scan044_29_31_40",
+    "scan044_29_37_44",
+    "scan050_04_43_46",
+    "scan050_06_26_34",
+    "scan050_06_33_44",
+    "scan061_24_29_39",
+    "scan074_17_40_45",
+    "scan074_18_20_46"
+  ],
+  "source": "12353fc11b7520c782acbb688f75cdcf93399529cedd21f06dcec3c514a5a3dd",
+  "base": "4bc455af5b0cf7dd82d6354aee0e495dcc089a0158bd0b032b146bb09bc8854a",
+  "arms": [
+    "native",
+    "graph_native",
+    "graph_corr"
+  ],
+  "empty_arms": [
+    "complete",
+    "no_ncc",
+    "no_propagation"
+  ],
+  "seeds": "upstream safe_state=0 for main continuations; independent source RNG only in explicit repeats"
+}

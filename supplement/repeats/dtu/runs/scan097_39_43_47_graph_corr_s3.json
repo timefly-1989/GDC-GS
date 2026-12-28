@@ -1,0 +1,86 @@
+{
+  "case": "scan097_39_43_47",
+  "mode": "graph_corr",
+  "seed": 3,
+  "start": "2026-12-27T20:25:27.781060+00:00",
+  "gpu": "0",
+  "status": "scored",
+  "end": "2026-12-27T20:35:15.751925+00:00",
+  "visible": {
+    "prediction_points": 387606,
+    "reference_points": 586408,
+    "accuracy_cd20_mm": 7.038581836910814,
+    "completeness_cd20_mm": 2.430733537031182,
+    "cd20_mm": 4.734657686970998,
+    "precision_1mm": 0.45444084972884835,
+    "recall_1mm": 0.5690935321482654,
+    "fscore_1mm": 0.5053456980123203,
+    "precision_2mm": 0.5328452087944975,
+    "recall_2mm": 0.7570087720494946,
+    "fscore_2mm": 0.6254483115027367,
+    "single_view_reference_points": 116513,
+    "coview_reference_points": 469895,
+    "single_view_recall_1mm": 0.30544231115841153,
+    "coview_recall_1mm": 0.6344672746039008
+  },
+  "raw": {
+    "prediction_points": 460085,
+    "reference_points": 586408,
+    "accuracy_cd20_mm": 8.981822507835968,
+    "completeness_cd20_mm": 2.278588459595278,
+    "cd20_mm": 5.630205483715623,
+    "precision_1mm": 0.3843615853592271,
+    "recall_1mm": 0.5698233994079208,
+    "fscore_1mm": 0.4590686893373407,
+    "precision_2mm": 0.45192736124846494,
+    "recall_2mm": 0.7595922975129944,
+    "fscore_2mm": 0.5666941351833173,
+    "single_view_reference_points": 116513,
+    "coview_reference_points": 469895,
+    "single_view_recall_1mm": 0.3058456996215015,
+    "coview_recall_1mm": 0.6352780940422861
+  },
+  "mesh_sha256": "3aa8c0eeb2725774eab3dfed210804bd146508d26585f5c002eed6ebbef7285a",
+  "score_sha256": "d049ec018079cfc82ba9418a14491cd7491346a4bc811d43a8e04ddcae8d7650",
+  "train_sha256": "a356b48b2345ee65b1c5a2a946e32eaf3f1b54d0b34d17f20d0d84b5bf4dd88e",
+  "calls": 6000,
+  "n": {
+    "available": 633977984.0,
+    "sampled": 24576000.0,
+    "matched": 4030780.0,
+    "corrected": 4030780.0,
+    "gradient_sign_changed": 1800955.0,
+    "sum_abs_mm": 1628581.9220428467,
+    "limit_violations": 0.0
+  },
+  "cache": "88e55d90b9b97ab5f2bd73bd9fe10850e3e3d0a62cc30d97ad14e6cbda371af6",
+  "seed_after_safe_state": 3,
+  "draws": 7000,
+  "source_sha256": "67e2f58480110d1d601b424d2796706880f6bc53b78acad32b555583593c2919",
+  "training_seconds": 560.2873606521171,
+  "peak_reserved_bytes": 2405433344,
+  "graph": {
+    "0039": [
+      "0043",
+      "0047"
+    ],
+    "0043": [
+      "0047",
+      "0039"
+    ],
+    "0047": [
+      "0043",
+      "0039"
+    ]
+  },
+  "intervention_sha256": "9980f1c38b1bfce4774e0ad011036e866c40b1e4a4751f8cfc00c55eacf7b585",
+  "gains": [
+    1.0,
+    1.0
+  ],
+  "calibration_sha256": "8b43372f1da621b4120ca4fbe44b1c16a66c0f159587a6bb61231a66e654c3ef",
+  "matcher_sha256": "790d07f0cbc0e6afadbf0b0f3007dca419d2a7b4239f11f66519c859518ef0a0",
+  "iterations": 10000,
+  "raw_score_sha256": "a3bec93db60322b21999830285710d729daba67f87361a018f2a46508a83b01f",
+  "raw_mesh_sha256": "8437f13dc665a00550cab019c7acd060f5869ddff4527738e2a7ea3efa69c700"
+}

@@ -1,0 +1,100 @@
+{
+  "neighbors": {
+    "0021": [
+      "0038",
+      "0047"
+    ],
+    "0038": [
+      "0021"
+    ],
+    "0047": [
+      "0021"
+    ]
+  },
+  "pairs": [
+    {
+      "views": [
+        "0021",
+        "0038"
+      ],
+      "shared_interior_tracks": 308,
+      "qualified_tracks": 263,
+      "cells": [
+        10,
+        10
+      ],
+      "score": 72.55287573213975,
+      "median_error_px": 0.22901626128289176,
+      "median_angle_deg": 11.818550206079516,
+      "median_std_255": 9.07717227935791,
+      "eligible": true,
+      "added": []
+    },
+    {
+      "views": [
+        "0021",
+        "0047"
+      ],
+      "shared_interior_tracks": 19,
+      "qualified_tracks": 18,
+      "cells": [
+        3,
+        3
+      ],
+      "score": 1.442529014143398,
+      "median_error_px": 0.351358912823881,
+      "median_angle_deg": 77.50281631308542,
+      "median_std_255": 7.452444791793823,
+      "eligible": true,
+      "added": [
+        [
+          "0021",
+          "0047"
+        ],
+        [
+          "0047",
+          "0021"
+        ]
+      ]
+    },
+    {
+      "views": [
+        "0038",
+        "0047"
+      ],
+      "shared_interior_tracks": 42,
+      "qualified_tracks": 41,
+      "cells": [
+        3,
+        2
+      ],
+      "score": 2.6784315807163623,
+      "median_error_px": 0.2787965123945041,
+      "median_angle_deg": 81.83430697576765,
+      "median_std_255": 8.32386302947998,
+      "eligible": false,
+      "added": []
+    }
+  ],
+  "original": {
+    "0021": [
+      "0038"
+    ],
+    "0047": [],
+    "0038": [
+      "0021"
+    ]
+  },
+  "rule": {
+    "max_error_px": 2.0,
+    "angle_deg": [
+      2.0,
+      100.0
+    ],
+    "patch_radius": 4,
+    "min_std_255": 4.0,
+    "grid": 4,
+    "min_cells_per_image": 3,
+    "min_tracks": 12
+  }
+}
